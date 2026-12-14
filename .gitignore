@@ -1,0 +1,15 @@
+﻿# 密钥与凭据
+.env
+*.env
+*.key
+*.pem
+credentials.*
+
+# 运行产物
+shim/shim.log
+shim/shim.out
+*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
